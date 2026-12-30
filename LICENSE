@@ -1,0 +1,79 @@
+AstroSeparate
+Copyright (c) 2026 Sergio Uruñuela Vergara. All rights reserved.
+Creator and owner: Sergio Uruñuela Vergara
+Official download: https://github.com/potter176/AstroSeparate
+
+FREEWARE LICENCE
+(La versión en español está más abajo.)
+
+1. What you may do. You may download AstroSeparate ("the Program") from its official page, install it on
+   your computers and use it free of charge, for personal or professional work. You may keep a backup copy
+   for yourself.
+
+2. Your images are yours. This licence gives the author no right over the images and projects that you open
+   or make with the Program. You may publish and sell them.
+
+3. What you may not do without written permission of the author:
+   a) give, publish, upload or share copies of the Program or of its installers, even free of charge. To
+      recommend it, share the address of the official download page;
+   b) sell, rent, lend or sublicense the Program, or include it in another product or service;
+   c) publish modified versions of the Program;
+   d) extract the AI models of the Program to use or distribute them apart from it;
+   e) remove or change the name of the author or the copyright notices.
+
+4. Third-party components. The Program contains libraries and other works that belong to other people. They
+   keep their own licences, listed in THIRD_PARTY.md and in the "licenses" folder. Nothing in this licence
+   limits the rights that those licences give you over those components. In particular, you may replace the
+   libraries under the GNU LGPL with versions modified by you, for your own use, and you may reverse engineer
+   the Program as far as that is needed to debug such modifications.
+
+5. Reverse engineering. Apart from section 4, you may not decompile or reverse engineer the Program, except
+   where the law allows it and does not let a licence forbid it.
+
+6. No warranty. The Program is provided "as is", without warranty of any kind. Keep copies of your images. As
+   far as the law allows, the author is not liable for damages caused by the use of the Program or by the
+   impossibility of using it. The rights that the law gives to consumers are not affected.
+
+7. End. If you break these conditions, this licence ends and you must delete your copies of the Program.
+
+--------------------------------------------------------------------------------------------------------------
+
+LICENCIA DE USO GRATUITO
+
+AstroSeparate
+Copyright (c) 2026 Sergio Uruñuela Vergara. Todos los derechos reservados.
+Creador y titular: Sergio Uruñuela Vergara
+Descarga oficial: https://github.com/potter176/AstroSeparate
+
+1. Qué puedes hacer. Puedes descargar AstroSeparate («el Programa») de su página oficial, instalarlo en tus
+   ordenadores y usarlo gratis, para trabajos personales o profesionales. Puedes guardar una copia de
+   seguridad para ti.
+
+2. Tus imágenes son tuyas. Esta licencia no da al autor ningún derecho sobre las imágenes y los proyectos que
+   abras o crees con el Programa. Puedes publicarlos y venderlos.
+
+3. Qué no puedes hacer sin permiso escrito del autor:
+   a) dar, publicar, subir o compartir copias del Programa o de sus instaladores, aunque sea gratis. Para
+      recomendarlo, comparte la dirección de la página oficial de descarga;
+   b) vender, alquilar, prestar o sublicenciar el Programa, ni incluirlo en otro producto o servicio;
+   c) publicar versiones modificadas del Programa;
+   d) extraer los modelos de IA del Programa para usarlos o distribuirlos por separado;
+   e) quitar o cambiar el nombre del autor o los avisos de derechos de autor.
+
+4. Componentes de terceros. El Programa contiene bibliotecas y otras obras que pertenecen a otras personas.
+   Conservan sus propias licencias, que figuran en THIRD_PARTY.md y en la carpeta «licenses». Nada de esta
+   licencia limita los derechos que esas licencias te dan sobre esos componentes. En particular, puedes
+   sustituir las bibliotecas con licencia GNU LGPL por versiones modificadas por ti, para tu propio uso, y
+   puedes aplicar ingeniería inversa al Programa en la medida necesaria para depurar esas modificaciones.
+
+5. Ingeniería inversa. Fuera de lo dicho en el apartado 4, no puedes descompilar el Programa ni aplicarle
+   ingeniería inversa, salvo cuando la ley lo permita y no deje que una licencia lo prohíba.
+
+6. Sin garantía. El Programa se ofrece «tal cual», sin garantía de ningún tipo. Guarda copias de tus
+   imágenes. En la medida en que la ley lo permita, el autor no responde de los daños causados por el uso del
+   Programa o por la imposibilidad de usarlo. Los derechos que la ley da a los consumidores no se ven
+   afectados.
+
+7. Fin. Si incumples estas condiciones, esta licencia termina y debes borrar tus copias del Programa.
+
+If the two versions differ, the Spanish one prevails. / Si las dos versiones difieren, prevalece la española.
