@@ -50,7 +50,7 @@ are published under MIT.
 |---|---|
 | Qt 6, PySide6 and Shiboken, © The Qt Company Ltd. and other contributors | LGPL-3.0 |
 | LibRaw, © LibRaw LLC (through rawpy, MIT), without its GPL demosaic packs | LGPL-2.1 or CDDL-1.0 |
-| FFmpeg, © the FFmpeg developers (part of OpenCV), built without its GPL parts | LGPL-2.1 or later |
+| FFmpeg, © the FFmpeg developers (part of OpenCV), built without its GPL parts. Not in the Mac version | LGPL-2.1 or later |
 | libquadmath, © Free Software Foundation (Linux package) | LGPL-2.1 or later |
 
 They are used without changes and loaded from separate files in the folder of the program. You can replace any of them
@@ -66,14 +66,14 @@ Qt also contains third-party code: <https://doc.qt.io/qt-6/licenses-used-in-qt.h
 |---|---|
 | Python | PSF-2.0 |
 | PyTorch | BSD-3-Clause and others |
-| Intel oneAPI Math Kernel Library (inside PyTorch) | Intel Simplified Software License. Not open source |
+| Intel oneAPI Math Kernel Library (inside PyTorch; not in the Mac version) | Intel Simplified Software License. Not open source |
 | NumPy, SciPy (with OpenBLAS) | BSD-3-Clause |
 | OpenCV | Apache-2.0 |
 | Pillow | MIT-CMU |
 | tifffile, imagecodecs | BSD-3-Clause. Codecs: zlib, libdeflate, XZ, Zstandard, libjpeg-turbo, liblj92, OpenJPEG, Little CMS, jxrlib, libjxl (Highway, Brotli), libwebp, libpng, LERC |
 | JasPer, Little CMS, libjpeg (inside LibRaw) | JasPer licence, MIT, IJG |
 | ICU (inside Qt) | Unicode licence |
-| GCC runtime libraries: libgomp, libgfortran | GPL-3.0 with the GCC Runtime Library Exception, which allows their use in any program |
+| GCC runtime libraries: libgomp, libgfortran (Windows and Linux) | GPL-3.0 with the GCC Runtime Library Exception, which allows their use in any program |
 | psutil | BSD-3-Clause |
 | PyInstaller (starts the packaged program) | GPL-2.0 with an exception that allows its use with any program |
 
